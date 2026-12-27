@@ -1,0 +1,6 @@
+{
+  "name": "Pilar Sekolah",
+  "description": "Dashboard eksekutif dan sistem monitoring program kerja sekolah terpadu untuk Kurikulum, Kesiswaan, Umum, pelaporan akreditasi, dan persetujuan tugas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
